@@ -5,20 +5,18 @@ Hi, I'm Shivam Bharadwaj ,<br><br>I am a Sr. Quality Assurance Engineer with an 
 
 ## 📙 Blog Posts:
 <!--START_SECTION:feed-->
+#### [The AI Bubble Just Cracked: What China’s Crash and Wall Street’s Worst Weak Mean for Your Job and…](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;the-ai-bubble-just-cracked-what-chinas-crash-and-wall-street-s-worst-weak-mean-for-your-job-and-13c7161a64a1?source&#x3D;rss-83a3482f034e------2) 
+**
+#### [ Stop Vibe Coding Your Production Code](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;stop-vibe-coding-your-production-code-2dc1a8633204?source&#x3D;rss-83a3482f034e------2) 
+*A Practical Guide to the New SDLC
+Continue reading on Syntest »*
+#### [What’s New in Playwright v1.64.0?](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;whats-new-in-playwright-v1-64-0-cb3588d6fe02?source&#x3D;rss-83a3482f034e------2) 
+*Continue reading on Syntest »*
 #### [Stop Paying GPT to Say “Yes” or “No”](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;stop-paying-gpt-to-say-yes-or-no-c3027b291b40?source&#x3D;rss-83a3482f034e------2) 
 *200x Faster Than GPT-5.1: Inside TypeSafe AI’s Jev
 Continue reading on Syntest »*
 #### [Why Software Fundamentals Still Matter in the Age of AI?](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;why-software-fundamentals-still-matter-in-the-age-of-ai-83ef54f22a81?source&#x3D;rss-83a3482f034e------2) 
 *Uncle Bob (Robert C. Martin) on the Future of Coding
-Continue reading on Syntest »*
-#### [Run Your Local AI as Copilot in VS Code Using Gemma4](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;run-your-local-ai-as-copilot-in-vs-code-using-gemma4-b0edeef13696?source&#x3D;rss-83a3482f034e------2) 
-*Run Your Local AI as Copilot in VS Code Using Gemma 4
-Continue reading on Syntest »*
-#### [I Stopped Paying for AI — Here&#39;s the Free Local Setup That Replaced It](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;i-stopped-paying-for-ai-heres-the-free-local-setup-that-replaced-it-ccb0f3b8c69b?source&#x3D;rss-83a3482f034e------2) 
-*No API Key. No Internet. No Bill. Running Gemma 4 on Your Laptop in 10 Minutes
-Continue reading on Syntest »*
-#### [90% Fewer Tokens, Same Answers — Here’s What Changed](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;90-fewer-tokens-same-answers-heres-what-changed-55f06766eec2?source&#x3D;rss-83a3482f034e------2) 
-*All I Had to Do Was Stop Being Lazy About Context
 Continue reading on Syntest »*
 <!--END_SECTION:feed-->
 
