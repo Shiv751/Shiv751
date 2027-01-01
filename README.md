@@ -5,6 +5,10 @@ Hi, I'm Shivam Bharadwaj ,<br><br>I am a Sr. Quality Assurance Engineer with an 
 
 ## 📙 Blog Posts:
 <!--START_SECTION:feed-->
+#### [Evals and Rubrics: How You Know Your LLM Feature Actually Works](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;evals-and-rubrics-how-you-know-your-llm-feature-actually-works-c6b566f3d9f8?source&#x3D;rss-83a3482f034e------2) 
+**
+#### [Playwright v1.66.0 Is Out: 5 Features That Fix Real Test Headaches](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;playwright-v1-66-0-is-out-5-features-that-fix-real-test-headaches-20918c1096fd?source&#x3D;rss-83a3482f034e------2) 
+**
 #### [The AI Bubble Just Cracked: What China’s Crash and Wall Street’s Worst Weak Mean for Your Job and…](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;the-ai-bubble-just-cracked-what-chinas-crash-and-wall-street-s-worst-weak-mean-for-your-job-and-13c7161a64a1?source&#x3D;rss-83a3482f034e------2) 
 **
 #### [ Stop Vibe Coding Your Production Code](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;stop-vibe-coding-your-production-code-2dc1a8633204?source&#x3D;rss-83a3482f034e------2) 
@@ -12,12 +16,6 @@ Hi, I'm Shivam Bharadwaj ,<br><br>I am a Sr. Quality Assurance Engineer with an 
 Continue reading on Syntest »*
 #### [What’s New in Playwright v1.64.0?](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;whats-new-in-playwright-v1-64-0-cb3588d6fe02?source&#x3D;rss-83a3482f034e------2) 
 *Continue reading on Syntest »*
-#### [Stop Paying GPT to Say “Yes” or “No”](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;stop-paying-gpt-to-say-yes-or-no-c3027b291b40?source&#x3D;rss-83a3482f034e------2) 
-*200x Faster Than GPT-5.1: Inside TypeSafe AI’s Jev
-Continue reading on Syntest »*
-#### [Why Software Fundamentals Still Matter in the Age of AI?](https:&#x2F;&#x2F;medium.com&#x2F;syntest&#x2F;why-software-fundamentals-still-matter-in-the-age-of-ai-83ef54f22a81?source&#x3D;rss-83a3482f034e------2) 
-*Uncle Bob (Robert C. Martin) on the Future of Coding
-Continue reading on Syntest »*
 <!--END_SECTION:feed-->
 
 
